@@ -1,2 +1,3 @@
-# lite-fitness-tracker-6g27
-Automated issue comment bot repository
+# Lite Fitness Tracker 6G27
+
+Automated issue comment bot repository.
